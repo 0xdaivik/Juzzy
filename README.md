@@ -1,51 +1,70 @@
-# Welcome to your Expo app 👋
+# 🎓 Welcome to Juzzy – The JECRC Community App  
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Juzzy is a modern, student-focused social platform built exclusively for **JECRC University**.  
+It’s designed to connect students, teachers, and the JECRC community in one vibrant space.  
 
-## Get started
+With Juzzy, you can:  
+- 📢 Share posts, updates, and ideas  
+- 💬 Interact with peers & teachers  
+- 🎯 Explore events, discussions, and announcements  
+- 🔐 Access the app securely using your **JECRC student email**  
 
-1. Install dependencies
+---
 
-   ```bash
-   npm install
-   ```
+## 📸 Screenshots & Demo
 
-2. Start the app
+<img width="1105" height="461" alt="Screenshot 2025-09-15 at 11 11 09 AM" src="https://github.com/user-attachments/assets/7603f33b-d2b4-43e8-bf6c-13ccbc7a804e" />
 
-   ```bash
-   npx expo start
-   ```
+---
 
-In the output, you'll find options to open the app in a
+## 🚀 Getting Started (For Developers)  
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+### 1. Install dependencies  
+```bash
+npm install
+```
+Start the app
+``` bash 
+npx expo start
+```
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+You’ll see options to open Juzzy in:
+	•	A development build
+	•	An Android emulator
+	•	An iOS simulator
+	•	Or Expo Go for quick testing
 
-## Get a fresh project
 
-When you're ready, run:
+## 📂 Project Structure
+
+/app         → Main app source code (screens, components, navigation)
+/assets      → Images, icons, and other static files
+/components  → Reusable UI components for the app
+/constants   → App-wide constants like colors & styles
+/utils       → Helper functions
+
+This project uses file-based routing via Expo Router.
+
+🔄 Reset Project
+
+Need a clean slate? Run:
 
 ```bash
 npm run reset-project
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+This moves starter code to /app-example and creates a fresh /app directory.
 
-## Learn more
+## 🤝 Contributing
 
-To learn more about developing your project with Expo, look at the following resources:
+Want to improve Juzzy? We welcome contributions!
+	1.	Fork the repo
+	2.	Create a new branch (feature/my-feature)
+	3.	Commit your changes
+	4.	Open a Pull Request 🚀
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+## 🌍 Community
 
-## Join the community
+Juzzy is built by students, for students.
+Join us in shaping the future of the JECRC digital community!
 
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
-# Juzzy
