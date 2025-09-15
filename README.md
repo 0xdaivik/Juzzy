@@ -13,7 +13,8 @@ With Juzzy, you can:
 
 ## 📸 Screenshots & Demo
 
-<img width="1105" height="461" alt="Screenshot 2025-09-15 at 11 11 09 AM" src="https://github.com/user-attachments/assets/7603f33b-d2b4-43e8-bf6c-13ccbc7a804e" />
+<img width="1362" height="570" alt="Screenshot 2025-09-15 at 12 22 34 PM" src="https://github.com/user-attachments/assets/2806f168-f08b-40dc-8ad1-e3528e6a6515" />
+
 
 ---
 
